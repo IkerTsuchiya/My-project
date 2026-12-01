@@ -2283,7 +2283,56 @@
         "gameEditorMode": "instances-editor"
       },
       "objectsGroups": [],
-      "variables": [],
+      "variables": [
+        {
+          "name": "Carril",
+          "persistentUuid": "ad85cf04-37c0-4fc6-849b-5271da4a9fad",
+          "type": "number",
+          "value": 2
+        },
+        {
+          "name": "Vidas",
+          "persistentUuid": "52336694-1175-4fe8-9e20-3645b56da26b",
+          "type": "number",
+          "value": 3
+        },
+        {
+          "name": "Score",
+          "persistentUuid": "9c1b9b69-7362-41d0-8918-9ef31c9237ed",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "Pildoras",
+          "persistentUuid": "33b6c5be-84f5-4698-81a7-497dc528536a",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "FaseCura",
+          "persistentUuid": "568e63db-0671-4b66-a228-a7d112bd0c97",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "Velocidad",
+          "persistentUuid": "9b0294b2-6b2b-4086-9308-05325b08398f",
+          "type": "number",
+          "value": 380
+        },
+        {
+          "name": "TipoEnemigo",
+          "persistentUuid": "8d157558-1686-46d0-b90c-6226928ab8e9",
+          "type": "number",
+          "value": 1
+        },
+        {
+          "name": "Invencible",
+          "persistentUuid": "e29c4764-d2e2-467b-bfe1-41d1e528b2a1",
+          "type": "number",
+          "value": 0
+        }
+      ],
       "instances": [
         {
           "angle": 0,
@@ -2331,7 +2380,14 @@
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
-          "initialVariables": []
+          "initialVariables": [
+            {
+              "name": "Numero",
+              "persistentUuid": "5523d051-04d8-47f8-9fb9-28c4c540992f",
+              "type": "number",
+              "value": 2
+            }
+          ]
         },
         {
           "angle": 0,
@@ -2347,7 +2403,14 @@
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
-          "initialVariables": []
+          "initialVariables": [
+            {
+              "name": "Numero",
+              "persistentUuid": "5523d051-04d8-47f8-9fb9-28c4c540992f",
+              "type": "number",
+              "value": 3
+            }
+          ]
         },
         {
           "angle": 0,
@@ -2358,8 +2421,8 @@
           "name": "GlobuloBlanco",
           "persistentUuid": "11877767-5d79-4b4c-a652-b7faff1289af",
           "width": 0,
-          "x": 296,
-          "y": 960,
+          "x": 365,
+          "y": 1073,
           "zOrder": 3,
           "numberProperties": [],
           "stringProperties": [],
@@ -2374,7 +2437,7 @@
           "name": "TxtScore",
           "persistentUuid": "bea33be6-67ca-4479-8eb3-994ea110b463",
           "width": 0,
-          "x": 488,
+          "x": 425,
           "y": 22,
           "zOrder": 4,
           "numberProperties": [],
@@ -2452,14 +2515,14 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 0,
-                        "y": 0
+                        "x": 64,
+                        "y": 64
                       },
                       "centerPoint": {
-                        "automatic": true,
+                        "automatic": false,
                         "name": "centre",
-                        "x": 0,
-                        "y": 0
+                        "x": 64,
+                        "y": 64
                       },
                       "customCollisionMask": [
                         [
@@ -2488,14 +2551,14 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 0,
-                        "y": 0
+                        "x": 64,
+                        "y": 64
                       },
                       "centerPoint": {
-                        "automatic": true,
+                        "automatic": false,
                         "name": "centre",
-                        "x": 0,
-                        "y": 0
+                        "x": 64,
+                        "y": 64
                       },
                       "customCollisionMask": [
                         [
@@ -2524,14 +2587,14 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 0,
-                        "y": 0
+                        "x": 64,
+                        "y": 64
                       },
                       "centerPoint": {
-                        "automatic": true,
+                        "automatic": false,
                         "name": "centre",
-                        "x": 0,
-                        "y": 0
+                        "x": 64,
+                        "y": 64
                       },
                       "customCollisionMask": [
                         [
@@ -2560,14 +2623,14 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 0,
-                        "y": 0
+                        "x": 64,
+                        "y": 64
                       },
                       "centerPoint": {
-                        "automatic": true,
+                        "automatic": false,
                         "name": "centre",
-                        "x": 0,
-                        "y": 0
+                        "x": 64,
+                        "y": 64
                       },
                       "customCollisionMask": [
                         [
@@ -2608,14 +2671,14 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 0,
-                        "y": 0
+                        "x": 64,
+                        "y": 64
                       },
                       "centerPoint": {
-                        "automatic": true,
+                        "automatic": false,
                         "name": "centre",
-                        "x": 0,
-                        "y": 0
+                        "x": 64,
+                        "y": 64
                       },
                       "customCollisionMask": [
                         [
@@ -2644,14 +2707,14 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 0,
-                        "y": 0
+                        "x": 64,
+                        "y": 64
                       },
                       "centerPoint": {
-                        "automatic": true,
+                        "automatic": false,
                         "name": "centre",
-                        "x": 0,
-                        "y": 0
+                        "x": 64,
+                        "y": 64
                       },
                       "customCollisionMask": [
                         [
@@ -2680,14 +2743,14 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 0,
-                        "y": 0
+                        "x": 64,
+                        "y": 64
                       },
                       "centerPoint": {
-                        "automatic": true,
+                        "automatic": false,
                         "name": "centre",
-                        "x": 0,
-                        "y": 0
+                        "x": 64,
+                        "y": 64
                       },
                       "customCollisionMask": [
                         [
@@ -2716,14 +2779,14 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 0,
-                        "y": 0
+                        "x": 64,
+                        "y": 64
                       },
                       "centerPoint": {
-                        "automatic": true,
+                        "automatic": false,
                         "name": "centre",
-                        "x": 0,
-                        "y": 0
+                        "x": 64,
+                        "y": 64
                       },
                       "customCollisionMask": [
                         [
@@ -2777,8 +2840,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 0,
-                        "y": 0
+                        "x": 64,
+                        "y": 64
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -2813,8 +2876,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 0,
-                        "y": 0
+                        "x": 64,
+                        "y": 64
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -2849,8 +2912,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 0,
-                        "y": 0
+                        "x": 64,
+                        "y": 64
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -2885,8 +2948,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 0,
-                        "y": 0
+                        "x": 64,
+                        "y": 64
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -2946,8 +3009,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 0,
-                        "y": 0
+                        "x": 64,
+                        "y": 64
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -2982,8 +3045,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 0,
-                        "y": 0
+                        "x": 64,
+                        "y": 64
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -3018,8 +3081,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 0,
-                        "y": 0
+                        "x": 64,
+                        "y": 64
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -3054,8 +3117,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 0,
-                        "y": 0
+                        "x": 64,
+                        "y": 64
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -3115,8 +3178,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 0,
-                        "y": 0
+                        "x": 48,
+                        "y": 48
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -3151,8 +3214,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 0,
-                        "y": 0
+                        "x": 48,
+                        "y": 48
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -3212,8 +3275,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 0,
-                        "y": 0
+                        "x": 48,
+                        "y": 48
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -3248,8 +3311,8 @@
                       "points": [],
                       "originPoint": {
                         "name": "origine",
-                        "x": 0,
-                        "y": 0
+                        "x": 48,
+                        "y": 48
                       },
                       "centerPoint": {
                         "automatic": true,
@@ -3291,7 +3354,14 @@
           "persistentUuid": "dbf554b6-afdb-4011-bef5-d037bad0298d",
           "type": "Sprite",
           "updateIfNotVisible": false,
-          "variables": [],
+          "variables": [
+            {
+              "name": "Numero",
+              "persistentUuid": "5523d051-04d8-47f8-9fb9-28c4c540992f",
+              "type": "number",
+              "value": 1
+            }
+          ],
           "effects": [],
           "behaviors": [],
           "animations": [
@@ -3561,7 +3631,1306 @@
           }
         ]
       },
-      "events": [],
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "SceneJustBegins"
+              },
+              "parameters": [
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "TxtAvisoCura"
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "TxtPildoras"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "PuntajeFinal",
+                "=",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "ResetTimer"
+              },
+              "parameters": [
+                "",
+                "\"SpawnBotiquin\""
+              ]
+            },
+            {
+              "type": {
+                "value": "ResetTimer"
+              },
+              "parameters": [
+                "",
+                "\"SpawnEnemigo\""
+              ]
+            },
+            {
+              "type": {
+                "value": "ResetTimer"
+              },
+              "parameters": [
+                "",
+                "\"SumarPuntos\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [],
+          "actions": [
+            {
+              "type": {
+                "value": "TiledSpriteObject::YOffset"
+              },
+              "parameters": [
+                "ArteriaFondo",
+                "-",
+                "Velocidad * TimeDelta()"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "MouseButtonFromTextPressed"
+              },
+              "parameters": [
+                "",
+                "\"Left\""
+              ]
+            },
+            {
+              "type": {
+                "value": "BuiltinCommonInstructions::CompareNumbers"
+              },
+              "parameters": [
+                "CursorX(\"Capa base\")",
+                "<",
+                "240"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Carril",
+                "=",
+                "1"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "MouseButtonFromTextPressed"
+              },
+              "parameters": [
+                "",
+                "\"Left\""
+              ]
+            },
+            {
+              "type": {
+                "value": "BuiltinCommonInstructions::CompareNumbers"
+              },
+              "parameters": [
+                "CursorX(\"Capa base\")",
+                ">=",
+                "240"
+              ]
+            },
+            {
+              "type": {
+                "value": "BuiltinCommonInstructions::CompareNumbers"
+              },
+              "parameters": [
+                "CursorX(\"Capa base\")",
+                "<=",
+                "480"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Carril",
+                "=",
+                "2"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "MouseButtonFromTextPressed"
+              },
+              "parameters": [
+                "",
+                "\"Left\""
+              ]
+            },
+            {
+              "type": {
+                "value": "BuiltinCommonInstructions::CompareNumbers"
+              },
+              "parameters": [
+                "CursorX(\"Capa base\")",
+                ">",
+                "480"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Carril",
+                "=",
+                "3"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "Carril",
+                "=",
+                "1"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetX"
+              },
+              "parameters": [
+                "GlobuloBlanco",
+                "=",
+                "lerp(GlobuloBlanco.X(), 210, 16 * TimeDelta())"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "Carril",
+                "=",
+                "2"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetX"
+              },
+              "parameters": [
+                "GlobuloBlanco",
+                "=",
+                "lerp(GlobuloBlanco.X(), 360, 16 * TimeDelta())"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "Carril",
+                "=",
+                "3"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetX"
+              },
+              "parameters": [
+                "GlobuloBlanco",
+                "=",
+                "lerp(GlobuloBlanco.X(), 510, 16 * TimeDelta())"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [],
+          "actions": [
+            {
+              "type": {
+                "value": "SetY"
+              },
+              "parameters": [
+                "VirusVerde",
+                "+",
+                "Velocidad * TimeDelta()"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetY"
+              },
+              "parameters": [
+                "BacteriaMorada",
+                "+",
+                "(Velocidad + 80) * TimeDelta()"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetY"
+              },
+              "parameters": [
+                "Botiquin",
+                "+",
+                "Velocidad * TimeDelta()"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetY"
+              },
+              "parameters": [
+                "PildoraCura",
+                "+",
+                "Velocidad * TimeDelta()"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "PosY"
+              },
+              "parameters": [
+                "VirusVerde",
+                ">",
+                "1350"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Delete"
+              },
+              "parameters": [
+                "VirusVerde",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "PosY"
+              },
+              "parameters": [
+                "BacteriaMorada",
+                ">",
+                "1350"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Delete"
+              },
+              "parameters": [
+                "BacteriaMorada",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "PosY"
+              },
+              "parameters": [
+                "PildoraCura",
+                ">",
+                "1350"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Delete"
+              },
+              "parameters": [
+                "PildoraCura",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "PosY"
+              },
+              "parameters": [
+                "Botiquin",
+                ">",
+                "1350"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Delete"
+              },
+              "parameters": [
+                "Botiquin",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "CompareTimer"
+              },
+              "parameters": [
+                "",
+                "\"SpawnEnemigo\"",
+                ">",
+                "0.6"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "ResetTimer"
+              },
+              "parameters": [
+                "",
+                "\"SpawnEnemigo\""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "TipoEnemigo",
+                "=",
+                "RandomInRange(1, 2)"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "TipoEnemigo",
+                    "=",
+                    "1"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Create"
+                  },
+                  "parameters": [
+                    "",
+                    "VirusVerde",
+                    "210 + (RandomInRange(0, 2) * 150)",
+                    "-80",
+                    ""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "TipoEnemigo",
+                    "=",
+                    "2"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Create"
+                  },
+                  "parameters": [
+                    "",
+                    "BacteriaMorada",
+                    "210 + (RandomInRange(0, 2) * 150)",
+                    "-80",
+                    ""
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "CompareTimer"
+              },
+              "parameters": [
+                "",
+                "\"SpawnBotiquin\"",
+                ">",
+                "8"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "ResetTimer"
+              },
+              "parameters": [
+                "",
+                "\"SpawnBotiquin\""
+              ]
+            },
+            {
+              "type": {
+                "value": "Create"
+              },
+              "parameters": [
+                "",
+                "Botiquin",
+                "210 + (RandomInRange(0, 2) * 150)",
+                "-80",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "FaseCura",
+                "=",
+                "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "CompareTimer"
+              },
+              "parameters": [
+                "",
+                "\"SpawnPildora\"",
+                ">",
+                "4"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "ResetTimer"
+              },
+              "parameters": [
+                "",
+                "\"SpawnPildora\""
+              ]
+            },
+            {
+              "type": {
+                "value": "Create"
+              },
+              "parameters": [
+                "",
+                "PildoraCura",
+                "210 + (RandomInRange(0, 2) * 150)",
+                "-80",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "CollisionNP"
+              },
+              "parameters": [
+                "GlobuloBlanco",
+                "Botiquin",
+                "",
+                "",
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Delete"
+              },
+              "parameters": [
+                "Botiquin",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Invencible",
+                "=",
+                "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "ResetTimer"
+              },
+              "parameters": [
+                "",
+                "\"Escudo\""
+              ]
+            },
+            {
+              "type": {
+                "value": "AnimatableCapability::AnimatableBehavior::SetIndex"
+              },
+              "parameters": [
+                "GlobuloBlanco",
+                "Animation",
+                "=",
+                "1"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Vidas",
+                    ">=",
+                    "3"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Score",
+                    "+",
+                    "50"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "TxtScore",
+                    "Text",
+                    "=",
+                    "\"SCORE: \" + ToString(Score)"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Vidas",
+                    "<",
+                    "3"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Vidas",
+                    "+",
+                    "1"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "Invencible",
+                "=",
+                "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "CompareTimer"
+              },
+              "parameters": [
+                "",
+                "\"Escudo\"",
+                ">=",
+                "2"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Invencible",
+                "=",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "AnimatableCapability::AnimatableBehavior::SetIndex"
+              },
+              "parameters": [
+                "GlobuloBlanco",
+                "Animation",
+                "=",
+                "0"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "CollisionNP"
+              },
+              "parameters": [
+                "GlobuloBlanco",
+                "VirusVerde",
+                "",
+                "",
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Delete"
+              },
+              "parameters": [
+                "VirusVerde",
+                ""
+              ]
+            }
+          ],
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Invencible",
+                    "=",
+                    "0"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Vidas",
+                    "-",
+                    "1"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "CollisionNP"
+              },
+              "parameters": [
+                "GlobuloBlanco",
+                "BacteriaMorada",
+                "",
+                "",
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Delete"
+              },
+              "parameters": [
+                "BacteriaMorada",
+                ""
+              ]
+            }
+          ],
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Invencible",
+                    "=",
+                    "0"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Vidas",
+                    "-",
+                    "1"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberObjectVariable"
+              },
+              "parameters": [
+                "Corazon",
+                "Numero",
+                "<=",
+                "Vidas"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "AnimatableCapability::AnimatableBehavior::SetIndex"
+              },
+              "parameters": [
+                "Corazon",
+                "Animation",
+                "=",
+                "0"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberObjectVariable"
+              },
+              "parameters": [
+                "Corazon",
+                "Numero",
+                ">",
+                "Vidas"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "AnimatableCapability::AnimatableBehavior::SetIndex"
+              },
+              "parameters": [
+                "Corazon",
+                "Animation",
+                "=",
+                "1"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "CompareTimer"
+              },
+              "parameters": [
+                "",
+                "\"SumarPuntos\"",
+                ">",
+                "0.5"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "ResetTimer"
+              },
+              "parameters": [
+                "",
+                "\"SumarPuntos\""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Score",
+                "+",
+                "10"
+              ]
+            },
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "TxtScore",
+                "Text",
+                "=",
+                "\"SCORE: \" + ToString(Score)"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Velocidad",
+                "+",
+                "5"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "Velocidad",
+                ">",
+                "1000"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Velocidad",
+                "=",
+                "1000"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "Score",
+                ">=",
+                "1000"
+              ]
+            },
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "FaseCura",
+                "=",
+                "0"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "FaseCura",
+                "=",
+                "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "TxtAvisoCura",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "TxtPildoras",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "ResetTimer"
+              },
+              "parameters": [
+                "",
+                "\"OcultarAviso\""
+              ]
+            },
+            {
+              "type": {
+                "value": "ResetTimer"
+              },
+              "parameters": [
+                "",
+                "\"SpawnPildora\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "CompareTimer"
+              },
+              "parameters": [
+                "",
+                "\"OcultarAviso\"",
+                ">",
+                "3"
+              ]
+            },
+            {
+              "type": {
+                "value": "BuiltinCommonInstructions::Once"
+              },
+              "parameters": []
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "TxtAvisoCura"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "CollisionNP"
+              },
+              "parameters": [
+                "GlobuloBlanco",
+                "PildoraCura",
+                "",
+                "",
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Delete"
+              },
+              "parameters": [
+                "PildoraCura",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Pildoras",
+                "+",
+                "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Score",
+                "+",
+                "50"
+              ]
+            },
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "TxtPildoras",
+                "Text",
+                "=",
+                "\"PILDORAS: \" + ToString(Pildoras) + \"/3\""
+              ]
+            },
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "TxtScore",
+                "Text",
+                "=",
+                "\"SCORE: \" + ToString(Score)"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "Pildoras",
+                ">=",
+                "3"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "PuntajeFinal",
+                "=",
+                "Score"
+              ]
+            },
+            {
+              "type": {
+                "value": "Scene"
+              },
+              "parameters": [
+                "",
+                "\"Victoria\"",
+                "yes"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "Vidas",
+                "<=",
+                "0"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "PuntajeFinal",
+                "=",
+                "Score"
+              ]
+            },
+            {
+              "type": {
+                "value": "Scene"
+              },
+              "parameters": [
+                "",
+                "\"Derrota\"",
+                "yes"
+              ]
+            }
+          ]
+        }
+      ],
       "layers": [
         {
           "ambientLightColorB": 200,
@@ -3631,7 +5000,7 @@
           "cameraType": "",
           "followBaseLayerCamera": false,
           "isLightingLayer": false,
-          "isLocked": true,
+          "isLocked": false,
           "name": "",
           "renderingType": "",
           "visibility": true,
@@ -3890,14 +5259,15 @@
         },
         {
           "angle": 0,
-          "customSize": false,
-          "height": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 90,
           "keepRatio": true,
           "layer": "UI",
           "name": "TxtPuntaje",
           "persistentUuid": "877a5cac-f041-4b9d-8225-eaad50e82d96",
-          "width": 0,
-          "x": 142,
+          "width": 720,
+          "x": 0,
           "y": 267,
           "zOrder": 6,
           "numberProperties": [],
@@ -4103,8 +5473,8 @@
           "behaviors": [],
           "string": "PUNTAJE: 0",
           "font": "PressStart2P-Regular.ttf",
-          "textAlignment": "left",
-          "characterSize": 48,
+          "textAlignment": "center",
+          "characterSize": 34,
           "color": {
             "b": 28,
             "g": 231,
@@ -4126,9 +5496,9 @@
             "underlined": false,
             "text": "PUNTAJE: 0",
             "font": "PressStart2P-Regular.ttf",
-            "textAlignment": "left",
+            "textAlignment": "center",
             "verticalTextAlignment": "top",
-            "characterSize": 48,
+            "characterSize": 34,
             "lineHeight": 0,
             "color": "248;231;28"
           }
@@ -4440,13 +5810,121 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.546875,
+        "zoomFactor": 0.7370816317994031,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor"
       },
       "objectsGroups": [],
-      "variables": [],
+      "variables": [
+        {
+          "name": "ListaConsejos",
+          "persistentUuid": "e8ac634c-0f80-489a-b058-08286748d268",
+          "type": "array",
+          "children": [
+            {
+              "persistentUuid": "6c0fc422-cd3b-4a1d-be40-19f64da8cdf2",
+              "type": "string",
+              "value": "Lava tus manos con agua y jabón al menos 20 segundos."
+            },
+            {
+              "persistentUuid": "f6ecef4b-088d-41bf-a889-89427f316d94",
+              "type": "string",
+              "value": "Toma agua natural durante el día para mantenerte hidratado."
+            },
+            {
+              "persistentUuid": "9e79c386-6f8a-4fc8-8668-a328cdae1a5e",
+              "type": "string",
+              "value": "Duerme entre 7 y 9 horas cada noche para reforzar tus defensas."
+            },
+            {
+              "persistentUuid": "fe57db15-2b73-4b39-a431-653ec58e9c30",
+              "type": "string",
+              "value": "Come frutas y verduras variadas todos los días"
+            },
+            {
+              "persistentUuid": "1dd7cf48-ea15-41a3-88db-3a52d5a74922",
+              "type": "string",
+              "value": "Haz al menos 30 minutos de actividad física al día."
+            },
+            {
+              "persistentUuid": "11c59b9a-801f-47af-93f9-bad935c57f95",
+              "type": "string",
+              "value": "Cubre boca y nariz con el antebrazo al toser o estornudar."
+            },
+            {
+              "persistentUuid": "a582ec10-1030-470e-8a59-d7de84bf4682",
+              "type": "string",
+              "value": "Mantén al día tu esquema de vacunación."
+            },
+            {
+              "persistentUuid": "e0689e73-17f5-4021-84c3-2f868111ddf6",
+              "type": "string",
+              "value": "Ventila tu cuarto y espacios cerrados todos los días."
+            },
+            {
+              "persistentUuid": "8e5f5ed7-75cd-492b-bf18-38713079fced",
+              "type": "string",
+              "value": "No te automediques; consulta a un médico antes de tomar antibióticos."
+            },
+            {
+              "persistentUuid": "4edfade6-3dc7-4068-98b0-ba8ca9ea3d89",
+              "type": "string",
+              "value": "Acude a revisiones médicas preventivas al menos una vez cada 12 meses."
+            },
+            {
+              "persistentUuid": "e841a6c2-7fd3-4b72-9f17-5310a4308d24",
+              "type": "string",
+              "value": "Ante una cortada leve, lava con agua y jabón y presiona con una gasa limpia."
+            },
+            {
+              "persistentUuid": "6b9c39ad-515d-4d54-af81-dbeba815b766",
+              "type": "string",
+              "value": "Si hay sangrado fuerte, aplica presión firme y constante sobre la herida."
+            },
+            {
+              "persistentUuid": "111e6ac5-9e8a-4911-96be-dce66720ec0d",
+              "type": "string",
+              "value": "En quemaduras leves, enfría la zona con agua corriente fresca por 10 minutos."
+            },
+            {
+              "persistentUuid": "9d427fd4-a708-4159-b35d-e64e75fef151",
+              "type": "string",
+              "value": "Nunca apliques hielo, pasta de dientes ni cremas sobre una quemadura."
+            },
+            {
+              "persistentUuid": "96ef15ec-2d08-4c05-a8f5-d546a8ffe03a",
+              "type": "string",
+              "value": "Ante un sangrado de nariz, inclina la cabeza hacia adelante y presiona las fosas nasales."
+            },
+            {
+              "persistentUuid": "a6462c0d-6e7c-4157-a4ec-bbeacc1cc609",
+              "type": "string",
+              "value": "Si alguien se desmaya, acuéstalo boca arriba y eleva un poco sus piernas."
+            },
+            {
+              "persistentUuid": "3f914383-6e81-4b6a-969a-db61e579fe72",
+              "type": "string",
+              "value": "Ante un golpe o esguince, guarda reposo y aplica frío envuelto en una tela limpia."
+            },
+            {
+              "persistentUuid": "98791cd8-c6e5-4143-9b8f-debf6dd1f43f",
+              "type": "string",
+              "value": "n caso de insolación, lleva a la persona a la sombra y refréscala poco a poco."
+            },
+            {
+              "persistentUuid": "bc8ec4f3-362e-47ca-981c-278c9e9ba72d",
+              "type": "string",
+              "value": "Si alguien no responde o no respira, llama de inmediato al 911."
+            },
+            {
+              "persistentUuid": "b7e26df4-6e54-48e5-b4b7-d33c770d1a1c",
+              "type": "string",
+              "value": "Ten siempre un botiquín básico en casa con gasas, vendas y antiséptico."
+            }
+          ]
+        }
+      ],
       "instances": [
         {
           "angle": 0,
@@ -4530,16 +6008,34 @@
         },
         {
           "angle": 0,
-          "customSize": false,
-          "height": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 90,
           "keepRatio": true,
           "layer": "UI",
           "name": "TxtPuntaje",
           "persistentUuid": "9c8bbd21-f4c0-4fd4-bfef-5646ab292ff6",
-          "width": 0,
-          "x": 141,
+          "width": 720,
+          "x": 0,
           "y": 291,
           "zOrder": 6,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 95.8333333333,
+          "keepRatio": true,
+          "layer": "UI",
+          "name": "TxtConsejoRandom",
+          "persistentUuid": "2670e768-fe5c-4017-a9c7-c94d505cee5c",
+          "width": 600,
+          "x": 60,
+          "y": 353,
+          "zOrder": 7,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -4743,8 +6239,8 @@
           "behaviors": [],
           "string": "PUNTAJE: 0",
           "font": "PressStart2P-Regular.ttf",
-          "textAlignment": "left",
-          "characterSize": 48,
+          "textAlignment": "center",
+          "characterSize": 34,
           "color": {
             "b": 28,
             "g": 231,
@@ -4766,11 +6262,55 @@
             "underlined": false,
             "text": "PUNTAJE: 0",
             "font": "PressStart2P-Regular.ttf",
-            "textAlignment": "left",
+            "textAlignment": "center",
             "verticalTextAlignment": "top",
-            "characterSize": 48,
+            "characterSize": 34,
             "lineHeight": 0,
             "color": "248;231;28"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "TxtConsejoRandom",
+          "persistentUuid": "1b94ca9b-30ae-4865-b488-02e4f2debe36",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "string": "PUNTAJE: 0",
+          "font": "PressStart2P-Regular.ttf",
+          "textAlignment": "center",
+          "characterSize": 14,
+          "color": {
+            "b": 255,
+            "g": 255,
+            "r": 255
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 4,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "PUNTAJE: 0",
+            "font": "PressStart2P-Regular.ttf",
+            "textAlignment": "center",
+            "verticalTextAlignment": "top",
+            "characterSize": 14,
+            "lineHeight": 22,
+            "color": "255;255;255"
           }
         }
       ],
@@ -4791,6 +6331,9 @@
           },
           {
             "objectName": "TxtPuntaje"
+          },
+          {
+            "objectName": "TxtConsejoRandom"
           },
           {
             "objectName": "BtnMenuP"
@@ -4820,6 +6363,17 @@
                 "Text",
                 "=",
                 "\"PUNTAJE: \" + ToString(PuntajeFinal)"
+              ]
+            },
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "TxtConsejoRandom",
+                "Text",
+                "=",
+                "\"CONSEJO: \" + ListaConsejos[RandomInRange(0, 19)]"
               ]
             }
           ]
